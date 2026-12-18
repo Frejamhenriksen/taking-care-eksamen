@@ -1,0 +1,408 @@
+/* Hero-sektion */
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 5% 80px;
+  overflow: hidden;
+}
+
+.hero-figur {
+  width: 280px;
+  margin-bottom: 25px;
+
+  /* Animation af sølvmændene */
+  animation:
+    figurIntro 1.5s ease-in-out,
+    figurVug 6s ease-in-out 1.5s infinite;
+}
+
+.hero-tekst {
+  animation: tekstIntro 1.5s ease-in-out;
+}
+
+.hero h1 {
+  font-size: 65px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 650px;
+  margin: 0 auto 30px;
+}
+
+/* Animation af sølvmændene */
+
+@keyframes figurIntro {
+  0% {
+    transform: translateY(130px) scale(3.2);
+  }
+
+  30% {
+    transform: translateY(130px) scale(3.2);
+  }
+
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Rolig bevægelse fra side til side */
+
+@keyframes figurVug {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(-3deg);
+  }
+
+  75% {
+    transform: rotate(3deg);
+  }
+}
+
+/* Animation af teksten */
+
+@keyframes tekstIntro {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  70% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobil og tablet */
+
+@media (max-width: 900px) {
+  .logo {
+    width: 120px;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--sort);
+    padding: 30px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--gul);
+  }
+
+  nav a {
+    font-size: 20px;
+  }
+
+  nav.aaben {
+    display: flex;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .hero-figur {
+    width: 200px;
+  }
+}
+
+/* Respekterer brugerens animationsindstillinger */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-figur,
+  .hero-tekst {
+    animation: none;
+  }
+}
+
+/* Animation ved scrolling */
+
+.scroll-effekt {
+  transition: transform 0.3s ease-out;
+  transform-origin: center center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-effekt {
+    transform: none !important;
+    transition: none;
+  }
+}
+
+/* Vores services */
+
+.services {
+  padding: 50px 5%;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 45px;
+  font-weight: 800;
+  margin-bottom: 40px;
+}
+
+.service-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.service {
+  position: relative;
+  width: 30%;
+  max-width: 400px;
+  transition: transform 0.3s;
+}
+
+.service-tekst {
+  width: 100%;
+  display: block;
+}
+
+/* Tilpasning af Content Care, da den er lidt mindre end de andre */
+
+.service:nth-child(2) .service-tekst {
+  transform: scale(1.05) translateY(5px);
+}
+
+/* Den gule håndtegnede cirkel */
+
+.cirkel {
+  position: absolute;
+  top: -15%;
+  left: -20%;
+  width: 140%;
+  height: 125%;
+  max-width: none;
+  transform: rotate(-12deg);
+  pointer-events: none;
+
+  /* Skjuler cirklen */
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 0.5s ease-in-out;
+}
+
+/* Justering af cirklen omkring Content Care */
+
+.service:nth-child(2) .cirkel {
+  top: -8%;
+  left: -25%;
+  width: 150%;
+  height: 105%;
+  transform: rotate(0deg);
+}
+
+/* Hover-effekt */
+
+.service:hover,
+.service:focus-visible {
+  transform: scale(1.05);
+}
+
+.service:hover .cirkel,
+.service:focus-visible .cirkel {
+  clip-path: inset(0 0 0 0);
+}
+
+.services p {
+  margin-bottom: 25px;
+}
+
+/* Services på mobil */
+
+@media (max-width: 900px) {
+  .services {
+    padding: 60px 5%;
+  }
+
+  .services h2 {
+    font-size: 32px;
+  }
+
+  .service-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .service {
+    width: 85%;
+  }
+}
+
+/* Tilgængelighed */
+
+@media (prefers-reduced-motion: reduce) {
+  .service,
+  .cirkel {
+    transition: none;
+  }
+
+  .service:hover,
+  .service:focus-visible {
+    transform: none;
+  }
+}
+
+/* Udvalgte cases */
+
+.udvalgte-cases {
+  padding: 100px 5%;
+  text-align: center;
+  overflow: hidden;
+}
+
+.udvalgte-cases h2 {
+  font-size: 45px;
+  font-weight: 800;
+  margin-bottom: 60px;
+}
+
+/* Telefonkarussel */
+
+.telefon-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Telefonrammer */
+
+.telefon {
+  display: block;
+  width: 18%;
+  flex-shrink: 0;
+  aspect-ratio: 9 / 16;
+  border: 6px solid #333333;
+  border-radius: 25px;
+  background-color: black;
+  overflow: hidden;
+  transition: transform 0.8s ease-in-out;
+}
+
+.telefon video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Telefonernes forskellige størrelser */
+
+.telefon:nth-child(1),
+.telefon:nth-child(5) {
+  transform: scale(0.75);
+}
+
+.telefon:nth-child(2),
+.telefon:nth-child(4) {
+  transform: scale(0.9);
+}
+
+.telefon:nth-child(3) {
+  transform: scale(1.1);
+}
+
+/* Pile */
+
+.case-pile {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 40px 0;
+}
+
+.case-pile button {
+  background: none;
+  color: var(--gul);
+  border: 1px solid var(--gul);
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.case-pile button:hover {
+  background-color: var(--gul);
+  color: var(--sort);
+}
+
+/* Karussel på mobil */
+
+@media (max-width: 900px) {
+  .udvalgte-cases h2 {
+    font-size: 32px;
+  }
+
+  .telefon-container {
+    gap: 10px;
+  }
+
+  .telefon {
+    width: 30%;
+    border-width: 4px;
+    border-radius: 18px;
+  }
+
+  .telefon:nth-child(1),
+  .telefon:nth-child(5) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .telefon {
+    transition: none;
+  }
+}
+
+#pause-karussel {
+  width: auto;
+  padding: 0 18px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.services h2 a {
+  transition: color 0.3s;
+}
+
+.services h2 a:hover {
+  color: var(--gul);
+}

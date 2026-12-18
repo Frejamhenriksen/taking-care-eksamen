@@ -1,0 +1,119 @@
+/* Kontakt */
+
+.contact-side {
+  padding: 50px 5% 80px;
+}
+
+.contact-side h1 {
+  margin-bottom: 60px;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Kontaktoplysninger */
+
+.contact-tekst h2 {
+  font-size: clamp(30px, 4vw, 60px);
+  line-height: 1.1;
+  color: var(--gul);
+  margin-bottom: 30px;
+}
+
+.contact-tekst p {
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+.contact-info {
+  margin-top: 40px;
+}
+
+.contact-info a {
+  display: block;
+  width: fit-content;
+  margin-bottom: 15px;
+}
+
+.contact-info a:hover {
+  color: var(--gul);
+}
+
+/* Kontaktformular */
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-form label {
+  font-size: 14px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  background: var(--sort);
+  color: var(--hvid);
+  border: 1px solid #777;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: 1px solid var(--gul);
+  border-color: var(--gul);
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form .knap {
+  align-self: flex-start;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+#kontakt-status {
+  font-size: 14px;
+  color: var(--gul);
+}
+
+/* Mobil og tablet */
+
+@media (max-width: 900px) {
+  .contact-side h1 {
+    margin-bottom: 40px;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contact-info {
+    margin-top: 25px;
+  }
+
+  .contact-side {
+    padding-bottom: 50px;
+  }
+
+  .contact-form .knap {
+    width: 100%;
+  }
+}

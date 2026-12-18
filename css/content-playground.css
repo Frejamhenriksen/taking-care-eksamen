@@ -1,0 +1,288 @@
+.tc-playground-isolated {
+      
+      box-sizing: border-box !important;
+
+      --tc-text: var(--hvid);
+      --tc-bg: var(--sort);
+      --tc-border: #333333;
+      --tc-muted: #aaaaaa;
+      --tc-font: "Inter", sans-serif;
+      --tc-brand: var(--gul);
+
+      font-family: var(--tc-font) !important;
+      background: var(--tc-bg) !important;
+      color: var(--tc-text) !important;
+      display: flex !important;
+      flex-direction: column !important;
+      margin: 0;
+      padding: 0;
+    }
+
+    .tc-playground-isolated * {
+      box-sizing: border-box !important;
+    }
+
+    .tc-playground-isolated .wrapper {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+    }
+
+    .tc-playground-isolated .playground-logo {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      opacity: 0.6;
+      margin-bottom: 32px;
+      color: var(--tc-text) !important;
+    }
+
+    .tc-playground-isolated .screen {
+      display: none !important;
+      flex-direction: column;
+    }
+    .tc-playground-isolated .screen.active {
+      display: flex !important;
+    }
+
+    .tc-playground-isolated .intro-content h2,
+    .tc-playground-isolated .form-content h2,
+    .tc-playground-isolated .results-content h2 {
+      font-size: clamp(40px, 6vw, 72px) !important;
+      font-weight: 700 !important;
+      line-height: 0.95 !important;
+      letter-spacing: -0.04em !important;
+      margin: 0 0 24px !important;
+      color: var(--tc-brand) !important;
+    }
+
+    .tc-playground-isolated .intro-content p,
+    .tc-playground-isolated .form-content p,
+    .tc-playground-isolated .results-content > p {
+      font-size: 16px !important;
+      color: var(--tc-muted) !important;
+      margin: 0 0 32px !important;
+      line-height: 1.4 !important;
+      max-width: 500px !important;
+    }
+
+    .tc-playground-isolated .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 400px;
+      margin-bottom: 20px;
+    }
+
+    .tc-playground-isolated .input-field {
+      width: 100%;
+      padding: 16px;
+      background: transparent;
+      border: 1px solid var(--tc-border);
+      border-radius: 8px;
+      color: var(--tc-text);
+      font-family: var(--tc-font);
+      font-size: 15px;
+      outline: none;
+      transition: border-color 150ms ease;
+    }
+    .tc-playground-isolated .input-field:focus {
+      border-color: var(--tc-brand);
+    }
+
+    .tc-playground-isolated .form-content .consent {
+      font-size: 12px !important;
+      color: var(--tc-muted) !important;
+      max-width: 400px !important;
+      margin: 0 0 20px !important;
+      line-height: 1.4 !important;
+    }
+
+    .tc-playground-isolated .btn-pill {
+      appearance: none !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      background: var(--tc-brand) !important;
+      color: var(--tc-bg) !important;
+      border: 1px solid var(--tc-brand) !important;
+      padding: 16px 36px !important;
+      border-radius: 8px !important;
+      font-family: var(--tc-font) !important;
+      font-size: 13px !important;
+      font-weight: 700 !important;
+      letter-spacing: 0.05em !important;
+      cursor: pointer !important;
+      width: fit-content !important;
+      transition:
+        background 150ms ease,
+        color 150ms ease,
+        transform 150ms ease !important;
+    }
+    .tc-playground-isolated .btn-pill:hover {
+      background: var(--tc-bg) !important;
+      color: var(--tc-brand) !important;
+      transform: translateY(-2px) !important;
+    }
+    .tc-playground-isolated .btn-pill:disabled {
+      opacity: 0.5 !important;
+      cursor: default !important;
+      transform: none !important;
+    }
+
+    .tc-playground-isolated .question-header {
+      font-size: 11px !important;
+      font-weight: 700 !important;
+      letter-spacing: 0.1em !important;
+      text-transform: uppercase !important;
+      color: var(--tc-muted) !important;
+      margin-bottom: 20px !important;
+    }
+
+    .tc-playground-isolated .question h2 {
+      font-size: clamp(32px, 5vw, 56px) !important;
+      font-weight: 700 !important;
+      line-height: 0.95 !important;
+      letter-spacing: -0.03em !important;
+      margin: 0 0 32px !important;
+      color: var(--tc-text) !important;
+    }
+
+    .tc-playground-isolated .options {
+      display: grid !important;
+      gap: 12px !important;
+      margin-bottom: 32px !important;
+    }
+
+    .tc-playground-isolated .option {
+      width: 100% !important;
+      padding: 18px 24px !important;
+      background: transparent !important;
+      border: 1px solid var(--tc-border) !important;
+      border-radius: 12px !important;
+      color: var(--tc-text) !important;
+      font-family: var(--tc-font) !important;
+      font-size: 15px !important;
+      text-align: left !important;
+      cursor: pointer !important;
+      transition:
+        border-color 150ms ease,
+        background 150ms ease !important;
+    }
+    .tc-playground-isolated .option:hover {
+      background: var(--tc-brand) !important;
+      color: var(--tc-bg) !important;
+    }
+    .tc-playground-isolated .option.selected {
+      background: var(--tc-text) !important;
+      color: var(--tc-bg) !important;
+      border-color: var(--tc-text) !important;
+      font-weight: 700 !important;
+    }
+
+    .tc-playground-isolated .nav-buttons {
+      display: flex !important;
+      justify-content: space-between !important;
+      align-items: center;
+    }
+
+    .tc-playground-isolated .btn-back {
+      background: transparent !important;
+      border: none !important;
+      color: var(--tc-muted) !important;
+      font-family: var(--tc-font) !important;
+      font-size: 11px !important;
+      font-weight: 700 !important;
+      letter-spacing: 0.08em !important;
+      text-transform: uppercase !important;
+      cursor: pointer !important;
+      padding: 0 !important;
+      transition: color 150ms ease !important;
+    }
+    .tc-playground-isolated .btn-back:hover {
+      color: var(--tc-brand) !important;
+    }
+
+    /* Resultater */
+    .tc-playground-isolated .idea {
+      border: 1px solid var(--tc-border);
+      border-radius: 12px;
+      padding: 22px 24px;
+      margin-bottom: 12px;
+    }
+    .tc-playground-isolated .idea-num {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--tc-brand);
+      margin-bottom: 10px;
+    }
+    .tc-playground-isolated .idea h3 {
+      font-size: 22px;
+      margin: 0 0 12px;
+      color: var(--tc-text);
+    }
+    .tc-playground-isolated .idea p {
+      font-size: 14px;
+      margin: 0 0 8px;
+      color: var(--tc-muted);
+      line-height: 1.45;
+    }
+    .tc-playground-isolated .idea p:last-child {
+      margin-bottom: 0;
+    }
+    .tc-playground-isolated .idea p strong {
+      color: var(--tc-text);
+    }
+
+    .tc-playground-isolated .send-box {
+      margin-top: 32px;
+      padding-top: 28px;
+      border-top: 1px solid var(--tc-border);
+    }
+    .tc-playground-isolated .send-box h4 {
+      font-size: 16px;
+      margin: 0 0 16px;
+      color: var(--tc-text);
+    }
+    .tc-playground-isolated .send-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .tc-playground-isolated .send-row .input-field {
+      flex: 1 1 240px;
+      width: auto;
+    }
+    .tc-playground-isolated .status {
+      font-size: 13px;
+      margin-top: 14px;
+      color: var(--tc-muted);
+    }
+    .tc-playground-isolated .status.ok {
+      color: var(--tc-brand);
+    }
+    .tc-playground-isolated .status:empty {
+      display: none;
+    }
+    .tc-playground-isolated .retry {
+      margin-top: 28px;
+    }
+  
+.playground-intro { text-align: center; padding: 50px 5% 20px; }
+.tc-playground-isolated .playground-logo { width: auto; }
+.tc-playground-isolated button:focus-visible { outline: 2px solid var(--gul); outline-offset: 4px; }
+.tc-playground-isolated .wrapper { padding-bottom: 60px; }
+@media (max-width: 600px) {
+  .tc-playground-isolated .wrapper { padding: 24px 5% 50px; }
+  .tc-playground-isolated .send-row .input-field { flex-basis: 100%; width: 100%; }
+  .tc-playground-isolated .send-row .btn-pill { width: 100% !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tc-playground-isolated * { transition: none !important; }
+}

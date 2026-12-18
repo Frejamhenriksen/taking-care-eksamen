@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Taking Care</title>
+
+    <!-- Skrifttype -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- CSS og JavaScript -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/forside.css" />
+    <script src="js/main.js" defer></script>
+    <script src="js/forside.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header>
+      <a href="index.html">
+        <img class="logo" src="img/logogul.svg" alt="Taking Care – Forside" />
+      </a>
+
+      <button class="burger" aria-label="Åbn menu" aria-expanded="false" aria-controls="menu">☰</button>
+
+      <nav id="menu">
+        <a href="services.html">SERVICES</a>
+        <a href="cases.html">CASES</a>
+        <a href="content-playground.html">CONTENT PLAYGROUND</a>
+        <a href="about.html">ABOUT</a>
+        <a class="knap" href="contact.html">CONTACT</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero-sektion -->
+      <section class="hero scroll-effekt">
+        <img class="hero-figur" src="img/sølvmænd.png" alt="" />
+
+        <div class="hero-tekst">
+          <h1>MORE THAN JUST CONTENT.</h1>
+
+          <p>Vi er et kreativt contentbureau, der hjælper brands og mennesker med at få deres historier ud i verden.</p>
+
+          <a class="knap" href="contact.html">KONTAKT OS</a>
+        </div>
+      </section>
+      <!-- Vores services -->
+
+      <section class="services scroll-effekt">
+        <h2>
+          <a href="services.html">VORES SERVICES.</a>
+        </h2>
+
+        <div class="service-container">
+          <a class="service" href="services.html#creative-care">
+            <img class="service-tekst" src="img/creativecare.png" alt="Creative Care – Kreativ sparring" />
+            <img class="cirkel" src="img/cirkel.png" alt="" />
+          </a>
+
+          <a class="service" href="services.html#content-care">
+            <img class="service-tekst" src="img/contentcare.png" alt="Content Care – Indholdsproduktion" />
+            <img class="cirkel" src="img/cirkel.png" alt="" />
+          </a>
+
+          <a class="service" href="services.html#constant-care">
+            <img class="service-tekst" src="img/constantcare.png" alt="Constant Care – Fast kreativ partner" />
+            <img class="cirkel" src="img/cirkel.png" alt="" />
+          </a>
+        </div>
+
+        <p>Ved du ikke helt, hvad du har brug for? Det finder vi ud af sammen.</p>
+
+        <a class="knap" href="contact.html">KONTAKT OS</a>
+      </section>
+
+      <!-- Udvalgte cases -->
+
+      <section class="udvalgte-cases scroll-effekt">
+        <h2>UDVALGTE CASES.</h2>
+
+        <div class="telefon-container">
+          <a class="telefon" href="https://vm.tiktok.com/ZN84aEkkx/?_r=1&_t=ZN-9CJLPSU7KOE" target="_blank">
+            <video src="video/rosaogardit.mov" autoplay muted loop playsinline></video>
+          </a>
+
+          <a class="telefon" href="https://www.tiktok.com/@josva.h/video/7622332020110232854?_r=1&_t=ZN-9CJMHxA50FS" target="_blank">
+            <video src="video/josvaogsaso.mov" autoplay muted loop playsinline></video>
+          </a>
+
+          <a class="telefon" href="https://www.tiktok.com/@danishbeautyaward/video/7634874657870548246?_r=1&_t=ZN-9CJMJk8hAz0" target="_blank">
+            <video src="video/dba.mov" autoplay muted loop playsinline></video>
+          </a>
+
+          <a class="telefon" href="https://www.tiktok.com/@ellaaugustaa/video/7666037372819148054?_r=1&_t=ZN-9CJMOZc2Ous" target="_blank">
+            <video src="video/ellaaugusta.mov" autoplay muted loop playsinline></video>
+          </a>
+
+          <a class="telefon" href="https://www.tiktok.com/@luca.stereo/video/7609769781650083094?_r=1&_t=ZN-9CJLPSU7KOE" target="_blank">
+            <video src="video/josvaoglucastereo.MP4" autoplay muted loop playsinline></video>
+          </a>
+        </div>
+
+        <!-- Pile til karussellen -->
+
+        <div class="case-pile">
+          <button id="forrige" aria-label="Forrige video">←</button>
+          <button id="naeste" aria-label="Næste video">→</button>
+          <button id="pause-karussel">Pause</button>
+        </div>
+
+        <a class="knap" href="cases.html">Se alle cases</a>
+      </section>
+    </main>
+    <!-- Footer -->
+
+    <footer>
+      <div class="footer-container">
+        <!-- Logo -->
+
+        <div class="footer-logo">
+          <a href="index.html">
+            <img src="img/logogul.svg" alt="Taking Care" />
+          </a>
+
+          <p>More than just content.</p>
+        </div>
+
+        <!-- Navigation -->
+
+        <div class="footer-links">
+          <h3>Explore</h3>
+
+          <a href="services.html">Services</a>
+          <a href="cases.html">Cases</a>
+          <a href="content-playground.html">Content Playground</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <!-- Kontaktoplysninger -->
+
+        <div class="footer-links">
+          <h3>Let's talk</h3>
+
+          <a href="mailto:info@takingcare.dk">info@takingcare.dk</a>
+          <a href="tel:+4550572196">+45 50 57 21 96</a>
+
+          <p>Valdemarsgade 81, 5. tv.</p>
+          <p>CVR: 46783719</p>
+        </div>
+
+        <!-- Sociale medier -->
+
+        <div class="footer-links">
+          <h3>Follow us</h3>
+
+          <a href="https://www.instagram.com/__takingcare__/" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://www.tiktok.com/@___takingcare___" target="_blank" rel="noopener">TikTok ↗</a>
+          <a href="https://www.facebook.com/profile.php?id=61555308665070" target="_blank" rel="noopener">Facebook ↗</a>
+          <a href="https://www.linkedin.com/company/taking-care-of-content" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <div class="footer-bund">
+        <p>© 2026 Taking Care ApS</p>
+      </div>
+    </footer>
+  </body>
+</html>

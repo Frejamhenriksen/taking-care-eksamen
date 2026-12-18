@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Contact – Taking Care</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+
+    <script src="js/main.js" defer></script>
+    <script src="js/contact.js" defer></script>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header>
+      <a href="index.html">
+        <img class="logo" src="img/logogul.svg" alt="Taking Care – Forside" />
+      </a>
+
+      <button class="burger" aria-label="Åbn menu" aria-expanded="false" aria-controls="menu">☰</button>
+
+      <nav id="menu">
+        <a href="services.html">SERVICES</a>
+        <a href="cases.html">CASES</a>
+        <a href="content-playground.html">CONTENT PLAYGROUND</a>
+        <a href="about.html">ABOUT</a>
+        <a class="knap" href="contact.html">CONTACT</a>
+      </nav>
+    </header>
+    <main class="contact-side">
+      <h1>LET'S TALK.</h1>
+
+      <section class="contact-container">
+        <!-- Kontaktoplysninger -->
+
+        <div class="contact-tekst">
+          <h2>GODE HISTORIER<br />STARTER HER.</h2>
+
+          <p>Har du en idé, en udfordring eller bare brug for nogen at sparre med?</p>
+
+          <p>Fortæl os, hvad du har på hjerte. Så finder vi ud af resten sammen.</p>
+
+          <div class="contact-info">
+            <a href="mailto:info@takingcare.dk">info@takingcare.dk</a>
+            <a href="tel:+4550572196">+45 50 57 21 96</a>
+            <p>Valdemarsgade 81, 5. tv.</p>
+          </div>
+        </div>
+
+        <!-- Kontaktformular -->
+
+        <form id="kontaktformular" class="contact-form">
+          <label for="navn">Dit navn</label>
+          <input type="text" id="navn" name="name" autocomplete="name" required />
+
+          <label for="email">Din e-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" required />
+
+          <label for="firma">Virksomhed (valgfrit)</label>
+          <input type="text" id="firma" name="company" autocomplete="organization" />
+
+          <label for="service">Hvad er du interesseret i?</label>
+
+          <select id="service" name="service">
+            <option value="Ikke afklaret">Jeg er ikke helt sikker endnu</option>
+            <option value="Creative Care">Creative Care</option>
+            <option value="Content Care">Content Care</option>
+            <option value="Constant Care">Constant Care</option>
+            <option value="Andet">Andet</option>
+          </select>
+
+          <label for="besked">Fortæl os lidt om dit projekt</label>
+          <textarea id="besked" name="message" rows="5" required></textarea>
+
+          <button class="knap" type="submit">SEND BESKED →</button>
+
+          <p id="kontakt-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <!-- Footer -->
+
+    <footer>
+      <div class="footer-container">
+        <!-- Logo -->
+
+        <div class="footer-logo">
+          <a href="index.html">
+            <img src="img/logogul.svg" alt="Taking Care" />
+          </a>
+
+          <p>More than just content.</p>
+        </div>
+
+        <!-- Navigation -->
+
+        <div class="footer-links">
+          <h3>Explore</h3>
+
+          <a href="services.html">Services</a>
+          <a href="cases.html">Cases</a>
+          <a href="content-playground.html">Content Playground</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <!-- Kontaktoplysninger -->
+
+        <div class="footer-links">
+          <h3>Let's talk</h3>
+
+          <a href="mailto:info@takingcare.dk">info@takingcare.dk</a>
+          <a href="tel:+4550572196">+45 50 57 21 96</a>
+
+          <p>Valdemarsgade 81, 5. tv.</p>
+          <p>CVR: 46783719</p>
+        </div>
+
+        <!-- Sociale medier -->
+
+        <div class="footer-links">
+          <h3>Follow us</h3>
+
+          <a href="https://www.instagram.com/__takingcare__/" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://www.tiktok.com/@___takingcare___" target="_blank" rel="noopener">TikTok ↗</a>
+          <a href="https://www.facebook.com/profile.php?id=61555308665070" target="_blank" rel="noopener">Facebook ↗</a>
+          <a href="https://www.linkedin.com/company/taking-care-of-content" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <div class="footer-bund">
+        <p>© 2026 Taking Care ApS</p>
+      </div>
+    </footer>
+  </body>
+</html>

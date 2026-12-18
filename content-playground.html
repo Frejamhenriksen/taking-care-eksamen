@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Taking Care</title>
+
+    <!-- Skrifttype -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- CSS og JavaScript -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/content-playground.css" />
+    <script src="js/main.js" defer></script>
+    <script src="js/content-playground.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header>
+      <a href="index.html">
+        <img class="logo" src="img/logogul.svg" alt="Taking Care – Forside" />
+      </a>
+
+      <button class="burger" aria-label="Åbn menu" aria-expanded="false" aria-controls="menu">☰</button>
+
+      <nav id="menu">
+        <a href="services.html">SERVICES</a>
+        <a href="cases.html">CASES</a>
+        <a href="content-playground.html">CONTENT PLAYGROUND</a>
+        <a href="about.html">ABOUT</a>
+        <a class="knap" href="contact.html">CONTACT</a>
+      </nav>
+    </header>
+
+    <main class="playground-side">
+      <section class="playground-intro">
+        <h1>CONTENT PLAYGROUND.</h1>
+      </section>
+      <div class="tc-playground-isolated">
+        <div class="wrapper">
+          <div class="playground-logo">Taking Care</div>
+
+          <!-- INTRO -->
+          <section class="screen active" id="screenIntro">
+            <div class="intro-content">
+              <h2>Let's make something worth posting.</h2>
+              <p>Svar på et par spørgsmål.<br />Få tre konkrete idéer til dit næste indhold.</p>
+              <button class="btn-pill" id="startBtn">Begynd her →</button>
+            </div>
+          </section>
+
+          <!-- FORMULAR -->
+          <section class="screen" id="screenForm">
+            <div class="form-content">
+              <h2>Først lidt om dig.</h2>
+              <p>Skriv dit navn og din mail, så ved vi, hvem vi laver idéerne til. Du kan sende dem til din egen mail til sidst.</p>
+
+              <div id="leadForm">
+                <div class="form-group">
+                  <input type="text" id="userName" aria-label="Dit navn" class="input-field" placeholder="Dit navn" autocomplete="name" />
+                  <input type="email" id="userEmail" aria-label="Din e-mailadresse" class="input-field" placeholder="Din e-mailadresse" autocomplete="email" />
+                  <input type="text" id="userCompany" aria-label="Firma (valgfrit)" class="input-field" placeholder="Firma (valgfrit)" autocomplete="organization" />
+                </div>
+                <p class="consent">Vi sender dit navn, din mail og dine svar til Taking Care, så vi kan vende tilbage til dig.</p>
+                <div class="status" id="formError" role="status" style="margin: 0 0 16px"></div>
+                <button type="button" class="btn-pill" id="leadBtn">Fortsæt til spørgsmål →</button>
+              </div>
+            </div>
+            <div class="nav-buttons" style="margin-top: 24px">
+              <button class="btn-back" onclick="goToScreen('screenIntro')">← Tilbage</button>
+            </div>
+          </section>
+
+          <!-- SPØRGSMÅL bygges af scriptet -->
+          <div id="questionsHost"></div>
+
+          <!-- RESULTATER -->
+          <section class="screen" id="screenResults">
+            <div class="results-content">
+              <h2>Her er noget, du kunne lave.</h2>
+              <p id="resultsIntro"></p>
+              <div id="ideasList"></div>
+
+              <div class="send-box">
+                <h4>Vil du have idéerne på mail?</h4>
+                <div class="send-row">
+                  <input type="email" id="sendEmail" aria-label="Din e-mailadresse" class="input-field" placeholder="Din e-mailadresse" />
+                  <button class="btn-pill" id="sendBtn">Send til min mail →</button>
+                </div>
+                <div class="status" id="sendStatus" role="status"></div>
+              </div>
+
+              <button class="btn-pill retry" id="retryBtn">Prøv igen</button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

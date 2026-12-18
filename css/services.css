@@ -1,0 +1,158 @@
+/* Services-side */
+
+.services-side {
+  padding: 60px 5% 80px;
+}
+
+.services-side h1 {
+  margin-bottom: 50px;
+}
+
+/* Sticky sidemenu */
+
+.service-menu {
+  position: sticky;
+  top: 180px;
+  float: left;
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  z-index: 10;
+}
+
+.service-menu a {
+  font-size: 14px;
+  color: white;
+  transition: color 0.3s;
+}
+
+.service-menu a:hover,
+.service-menu a.aktiv {
+  color: var(--gul);
+}
+
+/* De enkelte services */
+
+.service-detaljer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+  margin-left: 220px;
+  padding: 60px 0;
+  min-height: 75vh;
+  scroll-margin-top: 130px;
+  border-bottom: 1px solid #333333;
+}
+
+.service-detaljer:last-child {
+  border-bottom: none;
+}
+
+/* Håndtegnede overskrifter */
+
+.service-overskrift {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+  margin-bottom: 30px;
+}
+
+.service-overskrift img {
+  width: 100%;
+  display: block;
+}
+
+.service-overskrift .fast-cirkel {
+  position: absolute;
+  width: 150%;
+  max-width: none;
+  height: 130%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-15deg);
+  pointer-events: none;
+  opacity: 0.3, 5;
+}
+
+/* Tekst og indhold */
+
+.service-detaljer h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.service-detaljer h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.service-detaljer p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.service-detaljer ul {
+  padding-left: 20px;
+  margin-bottom: 40px;
+}
+
+.service-detaljer li {
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.service-detaljer .knap {
+  display: inline-block;
+  margin-top: 15px;
+}
+
+/* Services på mobil og tablet */
+
+@media (max-width: 900px) {
+  .services-side h1 {
+    font-size: 35px;
+  }
+
+  .service-menu {
+    float: none;
+    position: static;
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+  }
+
+  .service-detaljer {
+    margin-left: 0;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    min-height: auto;
+    padding: 50px 0;
+  }
+
+  .service-overskrift {
+    width: 80%;
+    margin: 0 auto 30px;
+  }
+}
+
+.tilbage-knap {
+  display: block;
+  width: fit-content;
+  font-size: 13px;
+  margin-top: 20px;
+  color: var(--hvid);
+  transition: color 0.3s;
+}
+
+.tilbage-knap:hover {
+  color: var(--gul);
+}
+
+#services-top {
+  scroll-margin-top: 180px;
+}
